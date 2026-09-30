@@ -38,13 +38,8 @@ export default function Home() {
                 <a href={links.distinctful} target="_blank" rel="noopener noreferrer">
                   Distinctful
                 </a>
-                , my software product, and I write{' '}
-                <a href={links.founderFrames} target="_blank" rel="noopener noreferrer">
-                  Founder Frames
-                </a>
-                , a newsletter about the founders behind companies I find interesting.
-                Entrepreneurship fascinates me: how an idea becomes a product, and how a product
-                becomes a business.
+                , my software product. Entrepreneurship fascinates me: how an idea becomes a
+                product, and how a product becomes a business.
               </p>
               <p>
                 Before LexisNexis I interned at <span className="text-fg">SAS</span>, where I

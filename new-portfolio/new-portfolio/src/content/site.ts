@@ -14,7 +14,6 @@ export const links = {
   linkedin: "https://linkedin.com/in/azandeporter",
   github: "https://github.com/azandeporter",
   distinctful: "https://distinctful.com",
-  founderFrames: "https://www.founderframes.co/",
 } as const;
 
 export type Experience = {

@@ -42,13 +42,6 @@ test.describe('Content', () => {
     await expect(link).toHaveAttribute('rel', /noopener/);
   });
 
-  test('links to Founder Frames and opens it safely', async ({ page }) => {
-    const link = page.getByRole('link', { name: 'Founder Frames' });
-    await expect(link).toHaveAttribute('href', 'https://www.founderframes.co/');
-    await expect(link).toHaveAttribute('target', '_blank');
-    await expect(link).toHaveAttribute('rel', /noopener/);
-  });
-
   test('exposes contact links as accessible icons', async ({ page }) => {
     for (const [name, href] of [
       ['LinkedIn', 'https://linkedin.com/in/azandeporter'],
