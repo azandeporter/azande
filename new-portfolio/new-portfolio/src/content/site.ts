@@ -13,7 +13,6 @@ export const profile = {
 export const links = {
   linkedin: "https://linkedin.com/in/azandeporter",
   github: "https://github.com/azandeporter",
-  distinctful: "https://distinctful.com",
 } as const;
 
 export type Experience = {

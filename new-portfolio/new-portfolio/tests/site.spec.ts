@@ -35,13 +35,6 @@ test.describe('Content', () => {
     }
   });
 
-  test('links to Distinctful and opens it safely', async ({ page }) => {
-    const link = page.getByRole('link', { name: 'Distinctful' });
-    await expect(link).toHaveAttribute('href', 'https://distinctful.com');
-    await expect(link).toHaveAttribute('target', '_blank');
-    await expect(link).toHaveAttribute('rel', /noopener/);
-  });
-
   test('exposes contact links as accessible icons', async ({ page }) => {
     for (const [name, href] of [
       ['LinkedIn', 'https://linkedin.com/in/azandeporter'],

@@ -34,14 +34,6 @@ export default function Home() {
                 without wondering what will break.
               </p>
               <p>
-                Outside of work I build{' '}
-                <a href={links.distinctful} target="_blank" rel="noopener noreferrer">
-                  Distinctful
-                </a>
-                , my software product. Entrepreneurship fascinates me: how an idea becomes a
-                product, and how a product becomes a business.
-              </p>
-              <p>
                 Before LexisNexis I interned at <span className="text-fg">SAS</span>, where I
                 worked on the CI/CD and release tooling behind SAS Viya, and at{' '}
                 <span className="text-fg">TIAA</span>, where I built an internal system for
